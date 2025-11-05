@@ -1,20 +1,21 @@
 
-```
-# SimpleChat
+# Gabriel React Chatbot
 
-A minimal chatbot interface built with React. It simulates real-time user–bot interactions using the **premium-chatbot** library and includes a typing spinner, header, and clean visual layout.
+A lightweight chatbot interface built with React and powered by the **premium-chatbot** library. It provides a clean, responsive chat layout with a header, message bubbles, and a loading spinner for the bot’s responses.
+
+🔗 **Live Demo:** [gabriel-react-chatbot.vercel.app](https://gabriel-react-chatbot.vercel.app/)
 
 ## Features
-- User and bot message display with avatars  
-- Loading spinner during bot reply generation  
-- Auto-scroll to latest message  
-- Centralized primary color via CSS variable  
-- Modular React components for clarity and reusability  
+- Real-time user and bot interaction simulation  
+- Bot typing spinner for realistic feedback  
+- Distinct avatars for user and bot  
+- Responsive, minimalist interface  
+- Centralized primary color using CSS variables  
+- Fully component-based structure for scalability  
 
 ## Folder Structure
-```
 
-simple-chat/
+gabriel-react-chatbot/
 │
 ├── public/
 │   ├── robot.png
@@ -33,31 +34,24 @@ simple-chat/
 ├── App.jsx
 └── main.jsx
 
-````
 
 ## Setup
-```bash
-git clone https://github.com/your-username/simple-chat.git
-cd simple-chat
+
+git clone https://github.com/your-username/gabriel-react-chatbot.git
+cd gabriel-react-chatbot
 npm install
 npm run dev
-````
+
 
 ## Usage
 
-1. Type a message in the input box.
-2. Click **Send** or press **Enter**.
-3. The bot will display a typing spinner before responding automatically.
+1. Type a message into the input field.
+2. Press **Send** or hit **Enter**.
+3. Watch the spinner while the bot "types" and view the automated reply.
 
 ## Technologies
 
 * React
 * premium-chatbot
-* Vanilla CSS
+* CSS (Vanilla)
 
-## License
-
-MIT License
-
-```
-```
