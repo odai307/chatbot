@@ -14,31 +14,31 @@ A lightweight chatbot interface built with React and powered by the **premium-ch
 
 ## Folder Structure
 
-gabriel-react-chatbot/
-│
-├── public/
-│ ├── robot.png
-│ ├── user.png
-│ └── spinner.gif
-│
-└── src/
-├── components/
-│ ├── ChatHeader.jsx
-│ ├── ChatMessages.jsx
-│ ├── ChatMessage.jsx
-│ └── ChatInput.jsx
-│
-├── App.css
-├── index.css
-├── App.jsx
-└── main.jsx
+chatbot/
+- │
+- ├── public/
+- │ ├── robot.png
+- │ ├── user.png
+- │└── spinner.gif
+- │
+- └── src/
+- ├── components/
+- │ ├── ChatHeader.jsx
+- │ ├── ChatMessages.jsx
+- │ ├── ChatMessage.jsx
+- │ └── ChatInput.jsx
+- │
+- ├── App.css
+- ├── index.css
+- ├── App.jsx
+- └── main.jsx
 
 
 
 ## Setup
 
 - git clone https://github.com/your-username/gabriel-react-chatbot.git
-- cd gabriel-react-chatbot
+- cd chatbot
 - npm install
 - npm run dev
 
