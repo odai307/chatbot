@@ -1,0 +1,129 @@
+.send-btn {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 12px 20px;
+    margin-left: 10px;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.chat-input {
+    padding: 12px 15px;
+    border-radius: 10px;
+    border-width: 1px;
+    font-size: 15px;
+    flex-grow: 1;
+}
+
+.chat-input-container {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+.app-container {
+    max-width: 600px;
+    margin: auto;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.chat-message-user {
+    display: flex;
+    justify-content: flex-end;
+    align-items: start;
+}
+
+.chat-message-robot {
+    display: flex;
+    align-items: start;
+}
+
+.chat-message-text {
+    background-color: var(--secondary-color);
+    padding: 15px 20px;
+    border-radius: 10px;
+    margin-right: 10px;
+    margin-left: 10px;
+    margin-bottom: 20px;
+    max-width: 300px;
+}
+
+.chat-message-profile {
+    width: 45px;
+}
+
+.chat-messages-container {
+    flex-grow: 1;
+    margin-top: 20px;
+    overflow: scroll;
+    scrollbar-width: none;
+}
+
+.welcome-message {
+    text-align: center;
+    font-size: larger;
+    margin-top: 20px;
+}
+
+
+/* Test */
+
+
+.chat-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--primary-color);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 10px 10px 0 0;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+
+.chat-header-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.chat-header-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: white;
+    padding: 5px;
+}
+
+.chat-header-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.1;
+}
+
+.chat-header-title {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.chat-header-subtitle {
+    font-size: 13px;
+    color: #e0e0e0;
+}
+
+.chat-header-status {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 14px;
+}
+
+.status-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: #3adb6a;
+}
