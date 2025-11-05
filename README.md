@@ -1,16 +1,63 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+```
+# SimpleChat
 
-Currently, two official plugins are available:
+A minimal chatbot interface built with React. It simulates real-time user–bot interactions using the **premium-chatbot** library and includes a typing spinner, header, and clean visual layout.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
+- User and bot message display with avatars  
+- Loading spinner during bot reply generation  
+- Auto-scroll to latest message  
+- Centralized primary color via CSS variable  
+- Modular React components for clarity and reusability  
 
-## React Compiler
+## Folder Structure
+```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+simple-chat/
+│
+├── public/
+│   ├── robot.png
+│   ├── user.png
+│   └── spinner.gif
+│
+└── src/
+├── components/
+│   ├── ChatHeader.jsx
+│   ├── ChatMessages.jsx
+│   ├── ChatMessage.jsx
+│   └── ChatInput.jsx
+│
+├── App.css
+├── index.css
+├── App.jsx
+└── main.jsx
 
-## Expanding the ESLint configuration
+````
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Setup
+```bash
+git clone https://github.com/your-username/simple-chat.git
+cd simple-chat
+npm install
+npm run dev
+````
+
+## Usage
+
+1. Type a message in the input box.
+2. Click **Send** or press **Enter**.
+3. The bot will display a typing spinner before responding automatically.
+
+## Technologies
+
+* React
+* premium-chatbot
+* Vanilla CSS
+
+## License
+
+MIT License
+
+```
+```
