@@ -37,7 +37,7 @@ chatbot/
 
 ## Setup
 
-- git clone https://github.com/your-username/gabriel-react-chatbot.git
+- git clone https://github.com/odai307/gabriel-react-chatbot.git
 - cd chatbot
 - npm install
 - npm run dev
